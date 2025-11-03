@@ -1,2 +1,2 @@
 # LPENet2025
-The source code for LPENet
+The source code is publicly available here.
